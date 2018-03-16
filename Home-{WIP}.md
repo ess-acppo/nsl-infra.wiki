@@ -3,14 +3,17 @@ Welcome to the nsl-infra wiki!
 ## Items TODO
 1. Application and server logs go to Cloudwatch and finally freeze in S3 ( glacier). 
     1. Ability to monitor logs and raise alarms based on interesting pattern matching. Make the list of patterns plugable.
-2. Move Database to RDS
+2. Move Database to RDS.
+    1. Application layer ( tomcat) becomes stateless ( with exception of local users in LDAP)
+    1. Take a daily backup of RDS.
+    1. Deploy the app layer instance in a 2nd AZ for high availability. ( lower priority)
 3. Login / User management 
     1. Connect to DAWR AD (contact Tham and Glen Hart)
     2. Set up Roles in Jenkins
     3. Set up IAM roles and policies ( if needed) in AWS
-    4. For Application authentication user base is maintained locally. This is to be enhanced by ANBG
+    4. _For Application authentication user base is maintained locally. This is to be enhanced by ANBG_
 4. Automation testing
-5. Switch off http. Enhance mapper to accept “protocol” in mapper.host table. If not possible to modify code look at nginx / apache 
+5. Switch off http. _Enhance mapper to accept “protocol” in mapper.host table._ If not possible to modify code look at nginx / apache 
 6. New VPC : ( needs to be incorporated into Ansible scripts)
     1. VPC peering with Jenkins VPC
     2. Accept that
