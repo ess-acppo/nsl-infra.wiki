@@ -29,4 +29,5 @@ Welcome to the nsl-infra wiki!
 13. Expose unit and integration test html files onto Jenkins console
 14. print ELB , DNS name in output of create infrastructure jennies job.
 15. Policy around linux patching.
+16. Code review step (sonar , gerrit)
 16. Connect GitHub repo with Travis CI ( low priority)
