@@ -1,6 +1,10 @@
 Welcome to the nsl-infra wiki!
 
 ## Items TODO
+
+***
+### Imperative to be PRODUCTION ready:
+***
 1. Application and server logs go to Cloudwatch and finally freeze in S3 ( glacier). 
     1. Ability to monitor logs and raise alarms based on interesting pattern matching. Make the list of patterns plugable.
     1. Install Prometheus/Grafana (or Nagios or similar) at least for consuming JVM JMX matrices ( _and potentially custom JMX beans in future_) 
@@ -17,6 +21,11 @@ Welcome to the nsl-infra wiki!
 4. Automation testing  ( imperative for achieving CI/CD) 
 5. Jenkins backup (high priority) and improve jenkins installation (master - slave) ( low priority). Set up LDAP integration with DAWR LDAP for user authentication.
 5. Switch off http. _Enhance mapper to accept “protocol” in mapper.host table._ If not possible to modify code look at nginx / apache 
+
+***
+### Good to have:
+***
+
 6. New VPC : ( needs to be incorporated into Ansible scripts)
     1. VPC peering with Jenkins VPC
     2. Accept that
