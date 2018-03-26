@@ -13,7 +13,8 @@ Welcome to the nsl-infra wiki!
     2. Set up Roles in Jenkins
     3. Set up IAM roles and policies ( if needed) in AWS
     4. _For Application authentication user base is maintained locally. This is to be enhanced by ANBG_
-4. Automation testing
+4. Policy around Linux patching.
+4. Automation testing  ( imperative for achieving CI/CD) 
 5. Switch off http. _Enhance mapper to accept “protocol” in mapper.host table._ If not possible to modify code look at nginx / apache 
 6. New VPC : ( needs to be incorporated into Ansible scripts)
     1. VPC peering with Jenkins VPC
@@ -25,9 +26,8 @@ Welcome to the nsl-infra wiki!
 9. update Ansible  script with Route 53 
 10. aws-infra/tasks/make.yml has bastion host creation commented out as that was not completing but was creating the host. Investigate that. The sg for bastion host has been hard coded until this is fixed.
 11. Jenkins backup (high priority) and improve jenkins installation (master - slave) ( low priority). Set up LDAP integration with DAWR LDAP for user authentication.
-12. apaches/main.yml : at times create.ldif doesn’t complete successfully leading to logins failing. 
+12. apaches/main.yml: at times create.ldif doesn’t complete successfully leading to logins failing. 
 13. Expose unit and integration test html files onto Jenkins console
-14. print ELB , DNS name in output of create infrastructure jennies job.
-15. Policy around linux patching.
+14. print ELB, DNS name in output of create infrastructure jennies job.
 16. Code review step (sonar , gerrit)
 16. Connect GitHub repo with Travis CI ( low priority)
