@@ -8,7 +8,7 @@ Welcome to the nsl-infra wiki!
 1. Application and server logs go to Cloudwatch and finally freeze in S3 ( glacier). 
     1. Ability to monitor logs and raise alarms based on interesting pattern matching. Make the list of patterns plugable.
     1. Install Prometheus/Grafana (or Nagios or similar) at least for consuming JVM JMX matrices ( _and potentially custom JMX beans in future_) 
-2. Move Database to RDS.
+2. Move Database to RDS. (https://github.com/ess-acppo/nsl-infra/issues/8)
     1. Application layer ( tomcat) becomes stateless ( with exception of local users in LDAP)
     1. Take a daily backup of RDS.
     1. Deploy the app layer instance in a 2nd AZ for high availability. ( lower priority)
