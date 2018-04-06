@@ -40,3 +40,4 @@ Welcome to the nsl-infra wiki!
 14. print ELB, DNS name in output of create infrastructure jennies job.
 16. Code review step (sonar , gerrit)
 16. Connect GitHub repo with Travis CI ( low priority)
+17. Purchase reserved instances to reduce cost
