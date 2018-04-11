@@ -20,7 +20,7 @@ Welcome to the nsl-infra wiki!
 4. Policy around Linux patching.
 4. Automation testing  ( imperative for achieving CI/CD) 
 5. Jenkins backup (high priority) and improve jenkins installation (master - slave) ( low priority). Set up LDAP integration with DAWR LDAP for user authentication.
-5. Switch off http. _Enhance mapper to accept “protocol” in mapper.host table._ If not possible to modify code look at nginx / apache 
+
 
 ***
 ### Good to have:
